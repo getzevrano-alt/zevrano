@@ -12,7 +12,7 @@
     "./crypto": "./sdk/crypto-primitives.mjs"
   },
   "bin": {
-    "zevrano": "./scripts/cli.mjs"
+    "zevrano": "scripts/cli.mjs"
   },
   "files": [
     "sdk/",
