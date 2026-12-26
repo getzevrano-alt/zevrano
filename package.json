@@ -3,11 +3,34 @@
   "version": "1.0.0",
   "description": "Zevrano — Privacy & Zero-Knowledge Finance. Prove More. Reveal Less.",
   "type": "module",
+  "main": "./sdk/attestation.mjs",
+  "exports": {
+    ".": "./sdk/attestation.mjs",
+    "./attestation": "./sdk/attestation.mjs",
+    "./disclosure": "./sdk/disclosure.mjs",
+    "./expiration": "./sdk/expiration.mjs",
+    "./crypto": "./sdk/crypto-primitives.mjs"
+  },
+  "bin": {
+    "zevrano": "./scripts/cli.mjs"
+  },
+  "files": [
+    "sdk/",
+    "circuits/",
+    "contracts/",
+    "scripts/",
+    "README.md",
+    "LICENSE"
+  ],
   "homepage": "https://zevrano.bond",
   "repository": {
     "type": "git",
-    "url": "https://github.com/getzevrano-alt/zevrano.git"
+    "url": "git+https://github.com/getzevrano-alt/zevrano.git"
   },
+  "bugs": {
+    "url": "https://github.com/getzevrano-alt/zevrano/issues"
+  },
+  "author": "Zevrano (@ZevranoZK)",
   "scripts": {
     "start": "node server.mjs",
     "test": "node --test test/zevrano.test.mjs",
