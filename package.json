@@ -1,0 +1,31 @@
+{
+  "name": "zevrano",
+  "version": "1.0.0",
+  "description": "Zevrano — Privacy & Zero-Knowledge Finance. Prove More. Reveal Less.",
+  "type": "module",
+  "homepage": "https://zevrano.bond",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/getzevrano-alt/zevrano.git"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/zevrano.test.mjs",
+    "keygen": "node scripts/keygen.mjs",
+    "attest": "node scripts/cli.mjs attest --balance 84200 --threshold 25000 --asset USDC --ttl 3600",
+    "disclose": "node scripts/cli.mjs disclose --tier institutional --fields eligibility,assetClass",
+    "expire-check": "node scripts/cli.mjs expire --ttl 5",
+    "batch-verify": "node scripts/batch-verify.mjs",
+    "bench": "node scripts/bench.mjs",
+    "audit": "node scripts/audit-invariants.mjs"
+  },
+  "keywords": [
+    "zero-knowledge",
+    "privacy",
+    "defi",
+    "attestation",
+    "selective-disclosure",
+    "zevrano"
+  ],
+  "license": "MIT"
+}
